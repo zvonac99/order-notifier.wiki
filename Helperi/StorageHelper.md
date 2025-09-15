@@ -24,7 +24,7 @@ Također sadrži funkcionalnosti za čišćenje zastarjelih podataka i upravljan
 - `delete_user_meta(int $user_id, string $key): void`  
   Briše korisnički meta podatak.
 
-- `cleanup_stale_user_meta(string $key, int $max_age_in_seconds): void`  
+- `cleanup_expired_user_meta(string $key, int $max_age_in_seconds): void`  
   Briše zastarjele korisničke meta podatke starije od zadane granice i logira akciju.
 
 ---
