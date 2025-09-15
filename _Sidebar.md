@@ -1,6 +1,10 @@
 # Dokumentacija – Order Notifier
 
-* [Uvod](Uvod)
+## Pregled sadržaja
+
+- [Uvod i svrha](Uvod)  
+- [Proces i razvoj](Proces-i-razvoj)  
+- [Zaključak i refleksija](Zaključak-i-refleksija)
 
 ## Helperi
 
@@ -21,9 +25,9 @@
 
 ## Settings
 
-* [Postavke plugina](Settings/SettingsPage)
-* [Postavke plugina](Settings/SettingsPage)
-* [Notification Settings](Settings/Notification-Settings)
+* [Settings Page](Settings/SettingsPage)
+* [Trait](Settings/SettingsSanitizerTrait)
+* [Debug Page](Settings/DebugPage)
 
 ## SSE
 
@@ -31,8 +35,15 @@
 * [Data Event](SSE/DataEvent)
 * [Integracija](SSE/FactoryReadme)
 
+## Utils
+
+* [Debug](Utils/Debug)
+
 ## Opće klase
 
-* [Hook Loader](Opce/HookLoader)
-* [Autoloader](Opce/Autoloader)
-* [Debug](Opce/Debug)
+* [Order Notifier](order-notifier)
+* [Hook Loader](HookLoader)
+* [Autoloader](Autoloader)
+* [Lifecycle](Lifecycle)
+* [PluginAssets](PluginAssets)
+* [PluginCore](PluginCore)
