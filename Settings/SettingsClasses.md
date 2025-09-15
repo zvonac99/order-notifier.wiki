@@ -1,4 +1,4 @@
-# Order Notifier – Admin Classes
+# Order Notifier – Settings Classes
 
 Ovaj dokument pruža sažeti pregled **administracijskih klasa** unutar Order Notifier plugina.  
 Klase omogućuju konfiguraciju plugina, prikaz i upravljanje debug logovima te sigurnu sanitizaciju postavki.

@@ -8,36 +8,37 @@
 
 ## Helperi
 
-* [UserHelper](Helperi/UserHelper)
-* [StorageHelper](Helperi/StorageHelper)
-* [ScreenHelper](Helperi/ScreenHelper)
-* [OrdersHelper](Helperi/OrdersHelper)
+* [UserHelper](UserHelper)
+* [StorageHelper](StorageHelper)
+* [ScreenHelper](ScreenHelper)
+* [OrdersHelper](OrdersHelper)
 
 ## Lokalizacija
 
-* [Lokalizacija](Locale/Locale)
+* [Lokalizacija](Locale)
 
 ## Servisi
 
-* [Servisne klase](Service/Service)
-* [Order Event](Service/OrderEventService)
-* [Plugin Bootstraper](Service/PluginBootstrapper)
+* [Servisne klase](Service)
+* [Order Event](OrderEventService)
+* [Plugin Bootstraper](PluginBootstrapper)
 
 ## Settings
 
-* [Settings Page](Settings/SettingsPage)
-* [Trait](Settings/SettingsSanitizerTrait)
-* [Debug Page](Settings/DebugPage)
+* [Settings klase](SettingsClasses)
+* [Settings Page](SettingsPage)
+* [Trait](SettingsSanitizerTrait)
+* [Debug Page](DebugPage)
 
 ## SSE
 
-* [Pregled SSE](SSE/Readme)
-* [Data Event](SSE/DataEvent)
-* [Integracija](SSE/FactoryReadme)
+* [Pregled SSE](Readme)
+* [Data Event](DataEvent)
+* [Integracija](FactoryReadme)
 
 ## Utils
 
-* [Debug](Utils/Debug)
+* [Debug](Debug)
 
 ## Opće klase
 
